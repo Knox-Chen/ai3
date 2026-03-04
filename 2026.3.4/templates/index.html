@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>本周 AI 科研新进展</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <div class="brand">
+          <div class="brand__title">本周 AI 科研新进展</div>
+          <div class="brand__sub">
+            自动抓取 arXiv 最近 7 天论文 · 全黑科研风
+          </div>
+        </div>
+        <div class="pill">
+          {% if from_cache %}
+            <span class="dot dot--ok"></span> 已从缓存加载
+          {% else %}
+            <span class="dot dot--warn"></span> 刚刚抓取完成
+          {% endif %}
+        </div>
+      </header>
+
+      <section class="panel">
+        <form class="form" method="get" action="/">
+          <div class="form__row">
+            <label class="form__label" for="categories">分类（CSV）</label>
+            <input class="input" id="categories" name="categories" value="{{ categories }}" placeholder="例如：cs.AI,cs.LG,stat.ML" />
+          </div>
+          <div class="form__row">
+            <label class="form__label" for="max_results">论文数量</label>
+            <input class="input" id="max_results" name="max_results" type="number" min="1" max="200" value="{{ max_results }}" />
+          </div>
+          <div class="form__row form__row--inline">
+            <label class="checkbox">
+              <input type="checkbox" name="force_refresh" value="true" {% if force_refresh %}checked{% endif %} />
+              强制刷新（忽略缓存）
+            </label>
+          </div>
+          <div class="form__actions">
+            <button class="btn btn--primary" type="submit">一键查看本周</button>
+            <a class="btn" href="/refresh?categories={{ categories }}&max_results={{ max_results }}">强制刷新</a>
+          </div>
+        </form>
+      </section>
+
+      <section class="grid">
+        <div class="panel">
+          <div class="panel__title">本周汇总</div>
+          <div class="panel__meta">
+            {% if meta.since and meta.fetched_at %}
+              时间范围：{{ meta.since }} → {{ meta.fetched_at }}
+            {% endif %}
+          </div>
+          <div class="summary">
+            <div class="summary__headline">{{ weekly.headline }}</div>
+            <ul class="summary__bullets">
+              {% for b in weekly.bullets %}
+                <li>{{ b }}</li>
+              {% endfor %}
+            </ul>
+            {% if weekly.keywords %}
+              <div class="summary__kw">
+                <span class="muted">关键词：</span>
+                {% for k in weekly.keywords %}
+                  <span class="tag">{{ k }}</span>
+                {% endfor %}
+              </div>
+            {% endif %}
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel__title">论文列表</div>
+          <div class="panel__meta">
+            共 {{ papers|length }} 篇（点击直达原文 / PDF）
+          </div>
+
+          <div class="papers">
+            {% for p in papers %}
+              <article class="paper">
+                <div class="paper__top">
+                  <div class="paper__title">{{ p.title }}</div>
+                  <div class="paper__links">
+                    <a class="link" href="{{ p.arxiv_url }}" target="_blank" rel="noreferrer">arXiv</a>
+                    <a class="link" href="{{ p.pdf_url }}" target="_blank" rel="noreferrer">PDF</a>
+                  </div>
+                </div>
+                <div class="paper__meta">
+                  <span class="muted">发表于</span> {{ p.published.isoformat() }}
+                  <span class="sep">·</span>
+                  <span class="muted">作者</span> {{ (p.authors[:6])|join(", ") }}{% if p.authors|length > 6 %} 等{% endif %}
+                </div>
+                <div class="paper__cats">
+                  {% for c in p.categories[:8] %}
+                    <span class="tag tag--dim">{{ c }}</span>
+                  {% endfor %}
+                </div>
+                <details class="paper__abs">
+                  <summary>摘要（展开）</summary>
+                  <div class="paper__abs__text">{{ p.summary }}</div>
+                </details>
+              </article>
+            {% endfor %}
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="muted">
+          数据来源：arXiv · 仅用于研究阅读
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
+

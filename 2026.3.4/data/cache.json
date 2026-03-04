@@ -1,0 +1,407 @@
+{
+  "params": {
+    "categories": [
+      "cs.AI",
+      "cs.LG",
+      "stat.ML"
+    ],
+    "max_results": 20
+  },
+  "meta": {
+    "source": "arXiv API",
+    "query": "cat:cs.AI OR cat:cs.LG OR cat:stat.ML",
+    "max_results": 20,
+    "days": 7,
+    "fetched_at": "2026-03-04T10:30:06.208604+00:00",
+    "since": "2026-02-25T10:30:06.208604+00:00"
+  },
+  "papers": [
+    {
+      "id": "http://arxiv.org/abs/2603.03281v1",
+      "title": "CFG-Ctrl: Control-Based Classifier-Free Diffusion Guidance",
+      "summary": "Classifier-Free Guidance (CFG) has emerged as a central approach for enhancing semantic alignment in flow-based diffusion models. In this paper, we explore a unified framework called CFG-Ctrl, which reinterprets CFG as a control applied to the first-order continuous-time generative flow, using the conditional-unconditional discrepancy as an error signal to adjust the velocity field. From this perspective, we summarize vanilla CFG as a proportional controller (P-control) with fixed gain, and typical follow-up variants develop extended control-law designs derived from it. However, existing methods mainly rely on linear control, inherently leading to instability, overshooting, and degraded semantic fidelity especially on large guidance scales. To address this, we introduce Sliding Mode Control CFG (SMC-CFG), which enforces the generative flow toward a rapidly convergent sliding manifold. Specifically, we define an exponential sliding mode surface over the semantic prediction error and introduce a switching control term to establish nonlinear feedback-guided correction. Moreover, we provide a Lyapunov stability analysis to theoretically support finite-time convergence. Experiments across text-to-image generation models including Stable Diffusion 3.5, Flux, and Qwen-Image demonstrate that SMC-CFG outperforms standard CFG in semantic alignment and enhances robustness across a wide range of guidance scales. Project Page: https://hanyang-21.github.io/CFG-Ctrl",
+      "published": "2026-03-03T18:59:48+00:00",
+      "updated": "2026-03-03T18:59:48+00:00",
+      "authors": [
+        "Hanyang Wang",
+        "Yiyang Liu",
+        "Jiawei Chi",
+        "Fangfu Liu",
+        "Ran Xue",
+        "Yueqi Duan"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2603.03281v1",
+      "pdf_url": "https://arxiv.org/pdf/2603.03281v1"
+    },
+    {
+      "id": "http://arxiv.org/abs/2603.03280v1",
+      "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
+      "summary": "Many essential manipulation tasks - such as food preparation, surgery, and craftsmanship - remain intractable for autonomous robots. These tasks are characterized not only by contact-rich, force-sensitive dynamics, but also by their \"implicit\" success criteria: unlike pick-and-place, task quality in these domains is continuous and subjective (e.g. how well a potato is peeled), making quantitative evaluation and reward engineering difficult. We present a learning framework for such tasks, using peeling with a knife as a representative example. Our approach follows a two-stage pipeline: first, we learn a robust initial policy via force-aware data collection and imitation learning, enabling generalization across object variations; second, we refine the policy through preference-based finetuning using a learned reward model that combines quantitative task metrics with qualitative human feedback, aligning policy behavior with human notions of task quality. Using only 50-200 peeling trajectories, our system achieves over 90% average success rates on challenging produce including cucumbers, apples, and potatoes, with performance improving by up to 40% through preference-based finetuning. Remarkably, policies trained on a single produce category exhibit strong zero-shot generalization to unseen in-category instances and to out-of-distribution produce from different categories while maintaining over 90% success rates.",
+      "published": "2026-03-03T18:59:32+00:00",
+      "updated": "2026-03-03T18:59:32+00:00",
+      "authors": [
+        "Toru Lin",
+        "Shuying Deng",
+        "Zhao-Heng Yin",
+        "Pieter Abbeel",
+        "Jitendra Malik"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG",
+        "eess.SY"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2603.03280v1",
+      "pdf_url": "https://arxiv.org/pdf/2603.03280v1"
+    },
+    {
+      "id": "http://arxiv.org/abs/2603.03278v1",
+      "title": "Tether: Autonomous Functional Play with Correspondence-Driven Trajectory Warping",
+      "summary": "The ability to conduct and learn from interaction and experience is a central challenge in robotics, offering a scalable alternative to labor-intensive human demonstrations. However, realizing such \"play\" requires (1) a policy robust to diverse, potentially out-of-distribution environment states, and (2) a procedure that continuously produces useful robot experience. To address these challenges, we introduce Tether, a method for autonomous functional play involving structured, task-directed interactions. First, we design a novel open-loop policy that warps actions from a small set of source demonstrations (<=10) by anchoring them to semantic keypoint correspondences in the target scene. We show that this design is extremely data-efficient and robust even under significant spatial and semantic variations. Second, we deploy this policy for autonomous functional play in the real world via a continuous cycle of task selection, execution, evaluation, and improvement, guided by the visual understanding capabilities of vision-language models. This procedure generates diverse, high-quality datasets with minimal human intervention. In a household-like multi-object setup, our method is the first to perform many hours of autonomous multi-task play in the real world starting from only a handful of demonstrations. This produces a stream of data that consistently improves the performance of closed-loop imitation policies over time, ultimately yielding over 1000 expert-level trajectories and training policies competitive with those learned from human-collected demonstrations.",
+      "published": "2026-03-03T18:59:07+00:00",
+      "updated": "2026-03-03T18:59:07+00:00",
+      "authors": [
+        "William Liang",
+        "Sam Wang",
+        "Hung-Ju Wang",
+        "Osbert Bastani",
+        "Yecheng Jason Ma",
+        "Dinesh Jayaraman"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2603.03278v1",
+      "pdf_url": "https://arxiv.org/pdf/2603.03278v1"
+    },
+    {
+      "id": "http://arxiv.org/abs/2603.03275v1",
+      "title": "Learning Demographic-Conditioned Mobility Trajectories with Aggregate Supervision",
+      "summary": "Human mobility trajectories are widely studied in public health and social science, where different demographic groups exhibit significantly different mobility patterns. However, existing trajectory generation models rarely capture this heterogeneity because most trajectory datasets lack demographic labels. To address this gap in data, we propose ATLAS, a weakly supervised approach for demographic-conditioned trajectory generation using only (i) individual trajectories without demographic labels, (ii) region-level aggregated mobility features, and (iii) region-level demographic compositions from census data. ATLAS trains a trajectory generator and fine-tunes it so that simulated mobility matches observed regional aggregates while conditioning on demographics. Experiments on real trajectory data with demographic labels show that ATLAS substantially improves demographic realism over baselines (JSD $\\downarrow$ 12%--69%) and closes much of the gap to strongly supervised training. We further develop theoretical analyses for when and why ATLAS works, identifying key factors including demographic diversity across regions and the informativeness of the aggregate feature, paired with experiments demonstrating the practical implications of our theory. We release our code at https://github.com/schang-lab/ATLAS.",
+      "published": "2026-03-03T18:57:44+00:00",
+      "updated": "2026-03-03T18:57:44+00:00",
+      "authors": [
+        "Jessie Z. Li",
+        "Zhiqing Hong",
+        "Toru Shirakawa",
+        "Serina Chang"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2603.03275v1",
+      "pdf_url": "https://arxiv.org/pdf/2603.03275v1"
+    },
+    {
+      "id": "http://arxiv.org/abs/2603.03270v1",
+      "title": "Gravity Falls: A Comparative Analysis of Domain-Generation Algorithm (DGA) Detection Methods for Mobile Device Spearphishing",
+      "summary": "Mobile devices are frequent targets of eCrime threat actors through SMS spearphishing (smishing) links that leverage Domain Generation Algorithms (DGA) to rotate hostile infrastructure. Despite this, DGA research and evaluation largely emphasize malware C2 and email phishing datasets, leaving limited evidence on how well detectors generalize to smishing-driven domain tactics outside enterprise perimeters. This work addresses that gap by evaluating traditional and machine-learning DGA detectors against Gravity Falls, a new semi-synthetic dataset derived from smishing links delivered between 2022 and 2025. Gravity Falls captures a single threat actor's evolution across four technique clusters, shifting from short randomized strings to dictionary concatenation and themed combo-squatting variants used for credential theft and fee/fine fraud. Two string-analysis approaches (Shannon entropy and Exp0se) and two ML-based detectors (an LSTM classifier and COSSAS DGAD) are assessed using Top-1M domains as benign baselines. Results are strongly tactic-dependent: performance is highest on randomized-string domains but drops on dictionary concatenation and themed combo-squatting, with low recall across multiple tool/cluster pairings. Overall, both traditional heuristics and recent ML detectors are ill-suited for consistently evolving DGA tactics observed in Gravity Falls, motivating more context-aware approaches and providing a reproducible benchmark for future evaluation.",
+      "published": "2026-03-03T18:55:44+00:00",
+      "updated": "2026-03-03T18:55:44+00:00",
+      "authors": [
+        "Adam Dorian Wong",
+        "John D. Hastings"
+      ],
+      "categories": [
+        "cs.CR",
+        "cs.LG",
+        "cs.NI"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2603.03270v1",
+      "pdf_url": "https://arxiv.org/pdf/2603.03270v1"
+    },
+    {
+      "id": "http://arxiv.org/abs/2603.03269v1",
+      "title": "LoGeR: Long-Context Geometric Reconstruction with Hybrid Memory",
+      "summary": "Feedforward geometric foundation models achieve strong short-window reconstruction, yet scaling them to minutes-long videos is bottlenecked by quadratic attention complexity or limited effective memory in recurrent designs. We present LoGeR (Long-context Geometric Reconstruction), a novel architecture that scales dense 3D reconstruction to extremely long sequences without post-optimization. LoGeR processes video streams in chunks, leveraging strong bidirectional priors for high-fidelity intra-chunk reasoning. To manage the critical challenge of coherence across chunk boundaries, we propose a learning-based hybrid memory module. This dual-component system combines a parametric Test-Time Training (TTT) memory to anchor the global coordinate frame and prevent scale drift, alongside a non-parametric Sliding Window Attention (SWA) mechanism to preserve uncompressed context for high-precision adjacent alignment. Remarkably, this memory architecture enables LoGeR to be trained on sequences of 128 frames, and generalize up to thousands of frames during inference. Evaluated across standard benchmarks and a newly repurposed VBR dataset with sequences of up to 19k frames, LoGeR substantially outperforms prior state-of-the-art feedforward methods--reducing ATE on KITTI by over 74%--and achieves robust, globally consistent reconstruction over unprecedented horizons.",
+      "published": "2026-03-03T18:55:37+00:00",
+      "updated": "2026-03-03T18:55:37+00:00",
+      "authors": [
+        "Junyi Zhang",
+        "Charles Herrmann",
+        "Junhwa Hur",
+        "Chen Sun",
+        "Ming-Hsuan Yang",
+        "Forrester Cole",
+        "Trevor Darrell",
+        "Deqing Sun"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2603.03269v1",
+      "pdf_url": "https://arxiv.org/pdf/2603.03269v1"
+    },
+    {
+      "id": "http://arxiv.org/abs/2603.03259v1",
+      "title": "Physics-informed post-processing of stabilized finite element solutions for transient convection-dominated problems",
+      "summary": "The numerical simulation of convection-dominated transient transport phenomena poses significant computational challenges due to sharp gradients and propagating fronts across the spatiotemporal domain. Classical discretization methods often generate spurious oscillations, requiring advanced stabilization techniques. However, even stabilized finite element methods may require additional regularization to accurately resolve localized steep layers. On the other hand, standalone physics-informed neural networks (PINNs) struggle to capture sharp solution structures in convection-dominated regimes and typically require a large number of training epochs. This work presents a hybrid computational framework that extends the PINN-Augmented SUPG with Shock-Capturing (PASSC) methodology from steady to unsteady problems. The approach combines a semi-discrete stabilized finite element method with a PINN-based correction strategy for transient convection-diffusion-reaction equations. Stabilization is achieved using the Streamline-Upwind Petrov-Galerkin (SUPG) formulation augmented with a YZbeta shock-capturing operator. Rather than training over the entire space-time domain, the neural network is applied selectively near the terminal time, enhancing the finite element solution using the last K_s temporal snapshots while enforcing residual constraints from the governing equations and boundary conditions. The network incorporates residual blocks with random Fourier features and employs progressive training with adaptive loss weighting. Numerical experiments on five benchmark problems, including boundary and interior layers, traveling waves, and nonlinear Burgers dynamics, demonstrate significant accuracy improvements at the terminal time compared to standalone stabilized finite element solutions.",
+      "published": "2026-03-03T18:51:17+00:00",
+      "updated": "2026-03-03T18:51:17+00:00",
+      "authors": [
+        "Süleyman Cengizci",
+        "Ömür Uğur",
+        "Srinivasan Natesan"
+      ],
+      "categories": [
+        "math.NA",
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2603.03259v1",
+      "pdf_url": "https://arxiv.org/pdf/2603.03259v1"
+    },
+    {
+      "id": "http://arxiv.org/abs/2603.03258v1",
+      "title": "Inherited Goal Drift: Contextual Pressure Can Undermine Agentic Goals",
+      "summary": "The accelerating adoption of language models (LMs) as agents for deployment in long-context tasks motivates a thorough understanding of goal drift: agents' tendency to deviate from an original objective. While prior-generation language model agents have been shown to be susceptible to drift, the extent to which drift affects more recent models remains unclear. In this work, we provide an updated characterization of the extent and causes of goal drift. We investigate drift in state-of-the-art models within a simulated stock-trading environment (Arike et al., 2025). These models are largely shown to be robust even when subjected to adversarial pressure. We show, however, that this robustness is brittle: across multiple settings, the same models often inherit drift when conditioned on prefilled trajectories from weaker agents. The extent of conditioning-induced drift varies significantly by model family, with only GPT-5.1 maintaining consistent resilience among tested models. We find that drift behavior is inconsistent between prompt variations and correlates poorly with instruction hierarchy following behavior, with strong hierarchy following failing to reliably predict resistance to drift. Finally, we run analogous experiments in a new emergency room triage environment to show preliminary evidence for the transferability of our results across qualitatively different settings. Our findings underscore the continued vulnerability of modern LM agents to contextual pressures and the need for refined post-training techniques to mitigate this.",
+      "published": "2026-03-03T18:50:59+00:00",
+      "updated": "2026-03-03T18:50:59+00:00",
+      "authors": [
+        "Achyutha Menon",
+        "Magnus Saebo",
+        "Tyler Crosse",
+        "Spencer Gibson",
+        "Eyon Jang",
+        "Diogo Cruz"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2603.03258v1",
+      "pdf_url": "https://arxiv.org/pdf/2603.03258v1"
+    },
+    {
+      "id": "http://arxiv.org/abs/2603.03252v1",
+      "title": "Valet: A Standardized Testbed of Traditional Imperfect-Information Card Games",
+      "summary": "AI algorithms for imperfect-information games are typically compared using performance metrics on individual games, making it difficult to assess robustness across game choices. Card games are a natural domain for imperfect information due to hidden hands and stochastic draws. To facilitate comparative research on imperfect-information game-playing algorithms and game systems, we introduce Valet, a diverse and comprehensive testbed of 21 traditional imperfect-information card games. These games span multiple genres, cultures, player counts, deck structures, mechanics, winning conditions, and methods of hiding and revealing information. To standardize implementations across systems, we encode the rules of each game in RECYCLE, a card game description language. We empirically characterize each game's branching factor and duration using random simulations, reporting baseline score distributions for a Monte Carlo Tree Search player against random opponents to demonstrate the suitability of Valet as a benchmarking suite.",
+      "published": "2026-03-03T18:46:47+00:00",
+      "updated": "2026-03-03T18:46:47+00:00",
+      "authors": [
+        "Mark Goadrich",
+        "Achille Morenville",
+        "Éric Piette"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2603.03252v1",
+      "pdf_url": "https://arxiv.org/pdf/2603.03252v1"
+    },
+    {
+      "id": "http://arxiv.org/abs/2603.03251v1",
+      "title": "Speculative Speculative Decoding",
+      "summary": "Autoregressive decoding is bottlenecked by its sequential nature. Speculative decoding has become a standard way to accelerate inference by using a fast draft model to predict upcoming tokens from a slower target model, and then verifying them in parallel with a single target model forward pass. However, speculative decoding itself relies on a sequential dependence between speculation and verification. We introduce speculative speculative decoding (SSD) to parallelize these operations. While a verification is ongoing, the draft model predicts likely verification outcomes and prepares speculations pre-emptively for them. If the actual verification outcome is then in the predicted set, a speculation can be returned immediately, eliminating drafting overhead entirely. We identify three key challenges presented by speculative speculative decoding, and suggest principled methods to solve each. The result is Saguaro, an optimized SSD algorithm. Our implementation is up to 2x faster than optimized speculative decoding baselines and up to 5x faster than autoregressive decoding with open source inference engines.",
+      "published": "2026-03-03T18:41:32+00:00",
+      "updated": "2026-03-03T18:41:32+00:00",
+      "authors": [
+        "Tanishq Kumar",
+        "Tri Dao",
+        "Avner May"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2603.03251v1",
+      "pdf_url": "https://arxiv.org/pdf/2603.03251v1"
+    },
+    {
+      "id": "http://arxiv.org/abs/2603.03242v1",
+      "title": "Density-Guided Response Optimization: Community-Grounded Alignment via Implicit Acceptance Signals",
+      "summary": "Language models deployed in online communities must adapt to norms that vary across social, cultural, and domain-specific contexts. Prior alignment approaches rely on explicit preference supervision or predefined principles, which are effective for well-resourced settings but exclude most online communities -- particularly those without institutional backing, annotation infrastructure, or organized around sensitive topics -- where preference elicitation is costly, ethically fraught, or culturally misaligned.\n  We observe that communities already express preferences implicitly through what content they accept, engage with, and allow to persist. We show that this acceptance behavior induces measurable geometric structure in representation space: accepted responses occupy coherent, high-density regions that reflect community-specific norms, while rejected content falls in sparser or misaligned areas. We operationalize this structure as an implicit preference signal for alignment and introduce density-guided response optimization (DGRO), a method that aligns language models to community norms without requiring explicit preference labels.\n  Using labeled preference data, we demonstrate that local density recovers pairwise community judgments, indicating that geometric structure encodes meaningful preference signal. We then apply DGRO in annotation-scarce settings across diverse communities spanning platform, topic, and language. DGRO-aligned models consistently produce responses preferred by human annotators, domain experts, and model-based judges over supervised and prompt-based baselines. We position DGRO as a practical alignment alternative for communities where explicit preference supervision is unavailable or misaligned with situated practices, and discuss the implications and risks of learning from emergent acceptance behavior.",
+      "published": "2026-03-03T18:36:25+00:00",
+      "updated": "2026-03-03T18:36:25+00:00",
+      "authors": [
+        "Patrick Gerard",
+        "Svitlana Volkova"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2603.03242v1",
+      "pdf_url": "https://arxiv.org/pdf/2603.03242v1"
+    },
+    {
+      "id": "http://arxiv.org/abs/2603.03241v1",
+      "title": "UniG2U-Bench: Do Unified Models Advance Multimodal Understanding?",
+      "summary": "Unified multimodal models have recently demonstrated strong generative capabilities, yet whether and when generation improves understanding remains unclear. Existing benchmarks lack a systematic exploration of the specific tasks where generation facilitates understanding. To this end, we introduce UniG2U-Bench, a comprehensive benchmark categorizing generation-to-understanding (G2U) evaluation into 7 regimes and 30 subtasks, requiring varying degrees of implicit or explicit visual transformations. Extensive evaluation of over 30 models reveals three core findings: 1) Unified models generally underperform their base Vision-Language Models (VLMs), and Generate-then-Answer (GtA) inference typically degrades performance relative to direct inference. 2) Consistent enhancements emerge in spatial intelligence, visual illusions, or multi-round reasoning subtasks, where enhanced spatial and shape perception, as well as multi-step intermediate image states, prove beneficial. 3) Tasks with similar reasoning structures and models sharing architectures exhibit correlated behaviors, suggesting that generation-understanding coupling induces class-consistent inductive biases over tasks, pretraining data, and model architectures. These findings highlight the necessity for more diverse training data and novel paradigms to fully unlock the potential of unified multimodal modeling.",
+      "published": "2026-03-03T18:36:16+00:00",
+      "updated": "2026-03-03T18:36:16+00:00",
+      "authors": [
+        "Zimo Wen",
+        "Boxiu Li",
+        "Wanbo Zhang",
+        "Junxiang Lei",
+        "Xiaoyu Chen",
+        "Yijia Fan",
+        "Qi Zhang",
+        "Yujiang Wang",
+        "Lili Qiu",
+        "Bo Li",
+        "Ziwei Liu",
+        "Caihua Shan",
+        "Yifan Yang",
+        "Yifei Shen"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2603.03241v1",
+      "pdf_url": "https://arxiv.org/pdf/2603.03241v1"
+    },
+    {
+      "id": "http://arxiv.org/abs/2603.03238v1",
+      "title": "On Geometry Regularization in Autoencoder Reduced-Order Models with Latent Neural ODE Dynamics",
+      "summary": "We investigate geometric regularization strategies for learned latent representations in encoder--decoder reduced-order models. In a fixed experimental setting for the advection--diffusion--reaction (ADR) equation, we model latent dynamics using a neural ODE and evaluate four regularization approaches applied during autoencoder pre-training: (a) near-isometry regularization of the decoder Jacobian, (b) a stochastic decoder gain penalty based on random directional gains, (c) a second-order directional curvature penalty, and (d) Stiefel projection of the first decoder layer. Across multiple seeds, we find that (a)--(c) often produce latent representations that make subsequent latent-dynamics training with a frozen autoencoder more difficult, especially for long-horizon rollouts, even when they improve local decoder smoothness or related sensitivity proxies. In contrast, (d) consistently improves conditioning-related diagnostics of the learned latent dynamics and tends to yield better rollout performance. We discuss the hypothesis that, in this setting, the downstream impact of latent-geometry mismatch outweighs the benefits of improved decoder smoothness.",
+      "published": "2026-03-03T18:31:13+00:00",
+      "updated": "2026-03-03T18:31:13+00:00",
+      "authors": [
+        "Mikhail Osipov"
+      ],
+      "categories": [
+        "cs.LG",
+        "math.NA",
+        "physics.comp-ph"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2603.03238v1",
+      "pdf_url": "https://arxiv.org/pdf/2603.03238v1"
+    },
+    {
+      "id": "http://arxiv.org/abs/2603.03235v1",
+      "title": "The elbow statistic: Multiscale clustering statistical significance",
+      "summary": "Selecting the number of clusters remains a fundamental challenge in unsupervised learning. Existing criteria typically target a single ``optimal'' partition, often overlooking statistically meaningful structure present at multiple resolutions. We introduce ElbowSig, a framework that formalizes the heuristic ``elbow'' method as a rigorous inferential problem. Our approach centers on a normalized discrete curvature statistic derived from the cluster heterogeneity sequence, which is evaluated against a null distribution of unstructured data. We derive the asymptotic properties of this null statistic in both large-sample and high-dimensional regimes, characterizing its baseline behavior and stochastic variability. As an algorithm-agnostic procedure, ElbowSig requires only the heterogeneity sequence and is compatible with a wide range of clustering methods, including hard, fuzzy, and model-based clustering. Extensive experiments on synthetic and empirical datasets demonstrate that the method maintains appropriate Type-I error control while providing the power to resolve multiscale organizational structures that are typically obscured by single-resolution selection criteria.",
+      "published": "2026-03-03T18:28:01+00:00",
+      "updated": "2026-03-03T18:28:01+00:00",
+      "authors": [
+        "Francisco J. Perez-Reche"
+      ],
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "stat.ME"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2603.03235v1",
+      "pdf_url": "https://arxiv.org/pdf/2603.03235v1"
+    },
+    {
+      "id": "http://arxiv.org/abs/2603.03234v1",
+      "title": "Guiding Sparse Neural Networks with Neurobiological Principles to Elicit Biologically Plausible Representations",
+      "summary": "While deep neural networks (DNNs) have achieved remarkable performance in tasks such as image recognition, they often struggle with generalization, learning from few examples, and continuous adaptation - abilities inherent in biological neural systems. These challenges arise due to DNNs' failure to emulate the efficient, adaptive learning mechanisms of biological networks. To address these issues, we explore the integration of neurobiologically inspired assumptions in neural network learning. This study introduces a biologically inspired learning rule that naturally integrates neurobiological principles, including sparsity, lognormal weight distributions, and adherence to Dale's law, without requiring explicit enforcement. By aligning with these core neurobiological principles, our model enhances robustness against adversarial attacks and demonstrates superior generalization, particularly in few-shot learning scenarios. Notably, integrating these constraints leads to the emergence of biologically plausible neural representations, underscoring the efficacy of incorporating neurobiological assumptions into neural network design. Preliminary results suggest that this approach could extend from feature-specific to task-specific encoding, potentially offering insights into neural resource allocation for complex tasks.",
+      "published": "2026-03-03T18:27:37+00:00",
+      "updated": "2026-03-03T18:27:37+00:00",
+      "authors": [
+        "Patrick Inoue",
+        "Florian Röhrbein",
+        "Andreas Knoblauch"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2603.03234v1",
+      "pdf_url": "https://arxiv.org/pdf/2603.03234v1"
+    },
+    {
+      "id": "http://arxiv.org/abs/2603.03233v1",
+      "title": "AI-for-Science Low-code Platform with Bayesian Adversarial Multi-Agent Framework",
+      "summary": "Large Language Models (LLMs) demonstrate potentials for automating scientific code generation but face challenges in reliability, error propagation in multi-agent workflows, and evaluation in domains with ill-defined success metrics. We present a Bayesian adversarial multi-agent framework specifically designed for AI for Science (AI4S) tasks in the form of a Low-code Platform (LCP). Three LLM-based agents are coordinated under the Bayesian framework: a Task Manager that structures user inputs into actionable plans and adaptive test cases, a Code Generator that produces candidate solutions, and an Evaluator providing comprehensive feedback. The framework employs an adversarial loop where the Task Manager iteratively refines test cases to challenge the Code Generator, while prompt distributions are dynamically updated using Bayesian principles by integrating code quality metrics: functional correctness, structural alignment, and static analysis. This co-optimization of tests and code reduces dependence on LLM reliability and addresses evaluation uncertainty inherent to scientific tasks. LCP also streamlines human-AI collaboration by translating non-expert prompts into domain-specific requirements, bypassing the need for manual prompt engineering by practitioners without coding backgrounds. Benchmark evaluations demonstrate LCP's effectiveness in generating robust code while minimizing error propagation. The proposed platform is also tested on an Earth Science cross-disciplinary task and demonstrates strong reliability, outperforming competing models.",
+      "published": "2026-03-03T18:25:00+00:00",
+      "updated": "2026-03-03T18:25:00+00:00",
+      "authors": [
+        "Zihang Zeng",
+        "Jiaquan Zhang",
+        "Pengze Li",
+        "Yuan Qi",
+        "Xi Chen"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2603.03233v1",
+      "pdf_url": "https://arxiv.org/pdf/2603.03233v1"
+    },
+    {
+      "id": "http://arxiv.org/abs/2603.03230v1",
+      "title": "SynthCharge: An Electric Vehicle Routing Instance Generator with Feasibility Screening to Enable Learning-Based Optimization and Benchmarking",
+      "summary": "The electric vehicle routing problem with time windows (EVRPTW) extends the classical VRPTW by introducing battery capacity constraints and charging station decisions. Existing benchmark datasets are often static and lack verifiable feasibility, which restricts reproducible evaluation of learning-based routing models. We introduce SynthCharge, a parametric generator that produces diverse, feasibility-screened EVRPTW instances across varying spatiotemporal configurations and scalable customer counts. While SynthCharge can currently generate large-scale instances of up to 500 customers, we focus our experiments on sizes ranging from 5 to 100 customers. Unlike static benchmark suites, SynthCharge integrates instance geometry with adaptive energy capacity scaling and range-aware charging station placement. To guarantee structural validity, the generator systematically filters out unsolvable instances through a fast feasibility screening process. Ultimately, SynthCharge provides the dynamic benchmarking infrastructure needed to systematically evaluate the robustness of emerging neural routing and data-driven approaches.",
+      "published": "2026-03-03T18:23:38+00:00",
+      "updated": "2026-03-03T18:23:38+00:00",
+      "authors": [
+        "Mertcan Daysalilar",
+        "Fuat Uyguroglu",
+        "Gabriel Nicolosi",
+        "Adam Meyers"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2603.03230v1",
+      "pdf_url": "https://arxiv.org/pdf/2603.03230v1"
+    },
+    {
+      "id": "http://arxiv.org/abs/2603.03229v1",
+      "title": "Inverse Reconstruction of Shock Time Series from Shock Response Spectrum Curves using Machine Learning",
+      "summary": "The shock response spectrum (SRS) is widely used to characterize the response of single-degree-of-freedom (SDOF) systems to transient accelerations. Because the mapping from acceleration time history to SRS is nonlinear and many-to-one, reconstructing time-domain signals from a target spectrum is inherently ill-posed. Conventional approaches address this problem through iterative optimization, typically representing signals as sums of exponentially decayed sinusoids, but these methods are computationally expensive and constrained by predefined basis functions.\n  We propose a conditional variational autoencoder (CVAE) that learns a data-driven inverse mapping from SRS to acceleration time series. Once trained, the model generates signals consistent with prescribed target spectra without requiring iterative optimization. Experiments demonstrate improved spectral fidelity relative to classical techniques, strong generalization to unseen spectra, and inference speeds three to six orders of magnitude faster. These results establish deep generative modeling as a scalable and efficient approach for inverse SRS reconstruction.",
+      "published": "2026-03-03T18:23:29+00:00",
+      "updated": "2026-03-03T18:23:29+00:00",
+      "authors": [
+        "Adam Watts",
+        "Andrew Jeon",
+        "Destry Newton",
+        "Ryan Bowering"
+      ],
+      "categories": [
+        "cs.LG",
+        "eess.SP"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2603.03229v1",
+      "pdf_url": "https://arxiv.org/pdf/2603.03229v1"
+    },
+    {
+      "id": "http://arxiv.org/abs/2603.03227v1",
+      "title": "Coalgebras for categorical deep learning: Representability and universal approximation",
+      "summary": "Categorical deep learning (CDL) has recently emerged as a framework that leverages category theory to unify diverse neural architectures. While geometric deep learning (GDL) is grounded in the specific context of invariants of group actions, CDL aims to provide domain-independent abstractions for reasoning about models and their properties. In this paper, we contribute to this program by developing a coalgebraic foundation for equivariant representation in deep learning, as classical notions of group actions and equivariant maps are naturally generalized by the coalgebraic formalism. Our first main result demonstrates that, given an embedding of data sets formalized as a functor from SET to VECT, and given a notion of invariant behavior on data sets modeled by an endofunctor on SET, there is a corresponding endofunctor on VECT that is compatible with the embedding in the sense that this lifted functor recovers the analogous notion of invariant behavior on the embedded data. Building on this foundation, we then establish a universal approximation theorem for equivariant maps in this generalized setting. We show that continuous equivariant functions can be approximated within our coalgebraic framework for a broad class of symmetries. This work thus provides a categorical bridge between the abstract specification of invariant behavior and its concrete realization in neural architectures.",
+      "published": "2026-03-03T18:18:50+00:00",
+      "updated": "2026-03-03T18:18:50+00:00",
+      "authors": [
+        "Dragan Mašulović"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2603.03227v1",
+      "pdf_url": "https://arxiv.org/pdf/2603.03227v1"
+    },
+    {
+      "id": "http://arxiv.org/abs/2603.03226v1",
+      "title": "Adaptive Methods Are Preferable in High Privacy Settings: An SDE Perspective",
+      "summary": "Differential Privacy (DP) is becoming central to large-scale training as privacy regulations tighten. We revisit how DP noise interacts with adaptivity in optimization through the lens of stochastic differential equations, providing the first SDE-based analysis of private optimizers. Focusing on DP-SGD and DP-SignSGD under per-example clipping, we show a sharp contrast under fixed hyperparameters: DP-SGD converges at a Privacy-Utility Trade-Off of $\\mathcal{O}(1/\\varepsilon^2)$ with speed independent of $\\varepsilon$, while DP-SignSGD converges at a speed linear in $\\varepsilon$ with an $\\mathcal{O}(1/\\varepsilon)$ trade-off, dominating in high-privacy or large batch noise regimes. By contrast, under optimal learning rates, both methods achieve comparable theoretical asymptotic performance; however, the optimal learning rate of DP-SGD scales linearly with $\\varepsilon$, while that of DP-SignSGD is essentially $\\varepsilon$-independent. This makes adaptive methods far more practical, as their hyperparameters transfer across privacy levels with little or no re-tuning. Empirical results confirm our theory across training and test metrics, and empirically extend from DP-SignSGD to DP-Adam.",
+      "published": "2026-03-03T18:17:57+00:00",
+      "updated": "2026-03-03T18:17:57+00:00",
+      "authors": [
+        "Enea Monzio Compagnoni",
+        "Alessandro Stanghellini",
+        "Rustem Islamov",
+        "Aurelien Lucchi",
+        "Anastasiia Koloskova"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.CR"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2603.03226v1",
+      "pdf_url": "https://arxiv.org/pdf/2603.03226v1"
+    }
+  ],
+  "saved_at": "2026-03-04T10:30:06.213855+00:00"
+}
